@@ -19,16 +19,16 @@ const jpg = (hash) => `${hash}~mv2.jpg`;
 /* Categories — each has its own page and a nav link, in this order. */
 const GROUPS = [
   {
-    id: "games",
-    title: "Games",
-    page: "games.html",
-    blurb: "Team-built games I worked on as an environment, VFX and technical artist.",
-  },
-  {
     id: "techart",
     title: "Tech Art",
     page: "tech-art.html",
     blurb: "Shaders, real-time VFX, procedural generation, materials and lighting.",
+  },
+  {
+    id: "games",
+    title: "Games",
+    page: "games.html",
+    blurb: "Team-built games I worked on as an environment, VFX and technical artist.",
   },
   {
     id: "prototypes",
