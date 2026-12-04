@@ -267,6 +267,68 @@ const PROJECTS = [
 
   /* --------------------------- TECH ART --------------------------- */
   {
+    id: "character-animation",
+    group: "techart",
+    title: "Character Animation Pipeline",
+    subtitle: "Control Rig, Animation Set & Runtime Foot IK",
+    platform: "Maya / Unity",
+    tags: ["Animation", "Rigging", "Tools"],
+    year: "2026",
+    role: "Technical Animator",
+    type: "Technical Animation",
+    team: "Solo project · 10 days",
+    engine: "Unity 2022.3",
+    tools: "Maya 2026, Python, Unity 2022.3, C#",
+    cover: "media/character-animation/cover.jpg",
+    preview: "media/character-animation/rig-controllers.mp4",
+    gameplay: "media/character-animation/showcase.mp4",
+    gameplayPoster: "media/character-animation/poster.jpg",
+    summary:
+      "A ten-day solo project taking a character from a bare skeleton to a playable Unity build: a control rig in Maya, a set of 24 locomotion and combat clips, and a third-person controller with runtime foot IK. The rig-building and export scripts and the Unity gameplay code were written with AI assistance; I directed the design, tested each iteration in Maya and in engine, and tuned the results.",
+    contributions: [
+      "31-controller rig on a driver skeleton: FK spine and arms, IK legs with reverse-foot pivots",
+      "Weapon controller with hand / chest / world space switching",
+      "24 clips: idles, walk / run / sprint, stops, sprint starts, four-direction aim walk, four-hit combo",
+      "Unity controller: locomotion state machine, combo attacks, weapon hand-switching from animation events",
+      "Runtime foot IK for stairs and slopes",
+    ],
+    sections: [
+      {
+        kind: "clips",
+        title: "Control Rig",
+        intro: "Controllers drive a driver skeleton through constraints and IK; the original skeleton follows it one-to-one, so the exported hierarchy is unchanged.",
+        cols: 1,
+        items: [
+          {
+            video: "media/character-animation/rig-controllers.mp4",
+            title: "Controllers in Maya",
+            text: "Foot IK, centre of gravity, chest, upper arm, head and weapon — each moved in turn (keyed by script for this capture).",
+          },
+        ],
+      },
+      {
+        kind: "clips",
+        title: "Animation Set",
+        intro: "24 clips, grouped by state.",
+        cols: 2,
+        items: [
+          { video: "media/character-animation/anim-locomotion.mp4", title: "Idles & Locomotion" },
+          { video: "media/character-animation/anim-stops.mp4", title: "Stops", text: "Left- and right-foot variants, picked by which foot is planted." },
+          { video: "media/character-animation/anim-sprint-starts.mp4", title: "Sprint Starts" },
+          { video: "media/character-animation/anim-aim-walk.mp4", title: "Aim Walk" },
+          { video: "media/character-animation/anim-attacks.mp4", title: "Four-Hit Combo" },
+        ],
+      },
+      {
+        kind: "clips",
+        title: "Runtime Foot IK",
+        intro: "Ankle raycasts place each foot on stairs and slopes. A forefoot probe stops the toes clipping through step edges, and a push-off toe pitch keeps the rear foot grounded when walking uphill.",
+        cols: 1,
+        items: [{ video: "media/character-animation/foot-ik-stairs.mp4", title: "Stairs", text: "Walking down, then up, with foot IK on." }],
+      },
+    ],
+  },
+  {
     // Placeholder page — clip is 0:10–0:20 of the intro video; replace summary/contributions/sections later.
     id: "portal",
     group: "techart",
