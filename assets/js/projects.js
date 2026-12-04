@@ -39,7 +39,7 @@ const GROUPS = [
 ];
 
 /* Projects shown under "Highlights" on the home page, in this order. */
-const HIGHLIGHTS = ["afterglow", "lit-the-fire", "soul-gem", "merry-keystmas"];
+const HIGHLIGHTS = ["afterglow", "character-animation", "portal", "merry-keystmas"];
 
 const PROJECTS = [
   /* ---------------------------- GAMES ---------------------------- */
